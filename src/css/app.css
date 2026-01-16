@@ -1,0 +1,12 @@
+/* app global css */
+.offset-left-dialog .q-dialog__inner {
+  left: 125px !important;
+  right: auto !important;
+}
+
+@media (max-width: 599px) {
+  .offset-left-dialog .q-dialog__inner {
+    left: 0 !important;
+    right: 0 !important;
+  }
+}
